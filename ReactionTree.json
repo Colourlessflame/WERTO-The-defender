@@ -1,0 +1,22 @@
+[
+	{
+		"title": "Lie",
+		"tags": "",
+		"body": "You sneak you don't,\r\nGo get it.\r\n<< bye>> \r\nhmm",
+		"position": {
+			"x": 375,
+			"y": 207
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Truth",
+		"tags": "",
+		"body": "So you actually got it eh\r\n<< takeMoney>> \r\nwell I'll be, see you later then\r\n<< bye>>\r\nhmmm",
+		"position": {
+			"x": 143,
+			"y": 192
+		},
+		"colorID": 0
+	}
+]

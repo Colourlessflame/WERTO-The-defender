@@ -1,0 +1,102 @@
+[
+	{
+		"title": "Beginning/Borrowing",
+		"tags": "",
+		"body": "What are you here for?\nYeah\n[[ I'm jobless|borrow]] \n[[ To borrow |leave]]",
+		"position": {
+			"x": 132,
+			"y": 181
+		},
+		"colorID": 0
+	},
+	{
+		"title": "borrow",
+		"tags": "",
+		"body": "Then get out of here.\n<< bye>>\nAnotherOne",
+		"position": {
+			"x": -66,
+			"y": 406
+		},
+		"colorID": 0
+	},
+	{
+		"title": "leave",
+		"tags": "",
+		"body": "Ho Ho\nNow things are getting interesting,\nall right, i can loan you... hmmm. 40 gold give or take.\n<< giveMoney>> \nYou better pay back in ... 2 weeks.\nNow leave.\n<<bye>>\nChoice",
+		"position": {
+			"x": 342,
+			"y": 403
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Paying Back(HasMoney)",
+		"tags": "",
+		"body": "Here early eh?\nDo you finally have my money?\n[[ Yes |True]] \n[[No |False]]",
+		"position": {
+			"x": 782,
+			"y": 175
+		},
+		"colorID": 0
+	},
+	{
+		"title": "True",
+		"tags": "",
+		"body": "Well, well ,well, Hope you know that'll be 50 gold\nGotta factor in interest*wink*\nHmm\n\nSo you actually got it eh\n<< takeMoney>> \nwell I'll be, see you later then\n<< bye>>\nhmmm",
+		"position": {
+			"x": 605,
+			"y": 440
+		},
+		"colorID": 0
+	},
+	{
+		"title": "False",
+		"tags": "",
+		"body": "Well then go get it.\n<< bye>> \nhmm",
+		"position": {
+			"x": 1007,
+			"y": 433
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Paying Back(WithoutMoney)",
+		"tags": "",
+		"body": "Here early eh?\nDo you finally have my money?\n[[ Yes |Lying]] \n[[No |SayingTruth]]",
+		"position": {
+			"x": 1798,
+			"y": 201
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Lying",
+		"tags": "",
+		"body": "Well, well ,well, Hope you know that'll be 50 gold\nGotta factor in interest*wink*\nHmm\nYou sneak you don't,\nGo get it.\n<< bye>> \nhmm",
+		"position": {
+			"x": 1547,
+			"y": 419
+		},
+		"colorID": 0
+	},
+	{
+		"title": "SayingTruth",
+		"tags": "",
+		"body": "Well then go get it.\n<< bye>> \nhmm",
+		"position": {
+			"x": 2022,
+			"y": 437
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Time Out",
+		"tags": "",
+		"body": "Ace,\nYou're outta time\nYou're cutting it reallll close eh?\nLet's just take what we can now.\n<< takeMoney>>\nDon't expect to ever see my face again\n<< bye>>\ntch",
+		"position": {
+			"x": 1304,
+			"y": 157
+		},
+		"colorID": 0
+	}
+]
